@@ -1,4 +1,4 @@
-# Outreach draft — Rogue Coffee (rogue-coffee)
+# Outreach draft: Rogue Coffee (rogue-coffee)
 
 Status: DRAFT ONLY. Nothing has been sent. Requires explicit human approval before any send,
 per PIPELINE.md Fase 5. No public email outreach has been attempted for this business.
