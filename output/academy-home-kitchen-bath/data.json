@@ -1,0 +1,59 @@
+{
+  "slug": "academy-home-kitchen-bath",
+  "name": "Academy Home Kitchen & Bath",
+  "niche": "kitchen remodeler / handyman-remodelacion de cocinas y baños",
+  "city": "Cape Coral, FL",
+  "address": "814 SW Pine Island Rd Suite 310, Cape Coral, FL 33991, United States (Located in: Fountain Shoppes)",
+  "phone": "+1 239-410-7080",
+  "rating": 4.9,
+  "reviews": 140,
+  "category_on_maps": "Kitchen remodeler",
+  "hours_found": true,
+  "hours": [
+    "Sunday, Closed",
+    "Monday, 9 AM to 5 PM",
+    "Tuesday, 9 AM to 5 PM",
+    "Wednesday, 9 AM to 5 PM",
+    "Thursday, 9 AM to 5 PM",
+    "Friday, 9 AM to 5 PM",
+    "Saturday, Closed"
+  ],
+  "maps_url": "https://www.google.com/maps/place/Academy+Home+Kitchen+%26+Bath/data=!4m7!3m6!1s0x88db46bcb64f026f:0x621dd422e469fd94!8m2!3d26.6420057!4d-81.9962032!16s%2Fg%2F1jgm5rq7s!19sChIJbwJPtrxG24gRlP1p5CLUHWI?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+  "status": "skipped_has_website",
+  "status_reason": "CHECK CRITICO DE WEBSITE PROPIO (PIPELINE.md fase 1 punto 2): la ficha de Google Maps, al volver a consultarla en vivo con scripts/gmaps_detail.js, muestra el campo website = 'http://academyhomekitchens.com/' (el dato de discovery que decia 'sin boton de website' estaba desactualizado; Google ya lo muestra). Se verifico el dominio con curl (User-Agent Chrome real): academyhomekitchens.com responde HTTP 200, redirige a www.academyhomekitchens.com, <title>Home - Academy Home Kichen And Bath</title>, y el HTML contiene el telefono EXACTO +1 239-410-7080, la ciudad 'Cape Coral' repetida, y referencias directas a 'kitchen remodel', 'bath remodel', 'cabinet' y 'granite' (los mismos servicios de la ficha). No es una coincidencia de nombre ni un directorio de terceros (Houzz/Yelp/etc): es un sitio propio real, activo, con dominio .com propio y contenido especifico de este negocio. Segun el pipeline (FORGE-BRIEF 1, PIPELINE.md fase 1.2), un dominio propio real descarta la construccion del demo: el angulo correcto para este negocio seria 'propuesta de rediseño', no 'les construimos un sample website'. Por instruccion explicita de esta tarea, se detiene aqui sin pasar a fase 2 (build).",
+  "website_check": {
+    "google_maps_website_field": "http://academyhomekitchens.com/ (visto en vivo con scripts/gmaps_detail.js el 2026-11-29; el dato de discovery entregado en el encargo decia que la ficha NO tenia boton de website, pero al re-consultar la ficha en tiempo real Google SI muestra este campo)",
+    "domain_tested": "academyhomekitchens.com",
+    "curl_result": "curl -sL -A 'Mozilla/5.0 ... Chrome/122' http://academyhomekitchens.com/ -> HTTP_CODE 200, FINAL_URL http://www.academyhomekitchens.com/",
+    "page_title": "Home - Academy Home Kichen And Bath",
+    "evidence_matches": [
+      "Telefono +1 239-410-7080 aparece literal en el HTML (3 veces)",
+      "'Cape Coral' aparece repetido en el HTML",
+      "Contenido menciona 'kitchen remodel', 'bath remodel', 'cabinet' (13x), 'granite' (10x) -- coincide con serviceMentions de la ficha de Maps (granite selection 19 reviews, countertops 33 reviews, cabinet installation 2 reviews)",
+      "No tiene meta robots noindex; es un sitio operativo normal, no un placeholder de plantilla"
+    ],
+    "conclusion": "has_own_site = true (confianza alta). NO cumple el requisito require_no_website del pipeline para construir un demo tipo 'sample website'."
+  },
+  "has_own_site": true,
+  "website_found": "http://academyhomekitchens.com/",
+  "service_mentions_from_maps_panel": [
+    "granite selection, mentioned in 19 reviews",
+    "countertops, mentioned in 33 reviews",
+    "guest bathroom remodel, mentioned in 4 reviews",
+    "master bath remodel, mentioned in 4 reviews",
+    "responsive staff, mentioned in 10 reviews",
+    "installers, mentioned in 12 reviews",
+    "thoroughness, mentioned in 9 reviews",
+    "cabinet installation, mentioned in 2 reviews",
+    "backsplash, mentioned in 2 reviews",
+    "timeliness, mentioned in 7 reviews"
+  ],
+  "review_highlight_quotes_seen_on_panel": [
+    "Quality and Personal.. from start to finish could not be happier!",
+    "They did a fantastic job at a very good price and in a timely manner.",
+    "Friendly service and great deals."
+  ],
+  "language": "en",
+  "language_note": "Review highlight quotes y el website propio estan en ingles.",
+  "note": "Research detenido en fase 1 por el check critico de website propio. No se ejecutaron gmaps_reviews.js ni gmaps_photocycle.js ni se descargaron fotos, porque el pipeline indica detenerse inmediatamente al confirmar un dominio propio real (no construir el demo tipo 'sample website' para negocios con website). No se creo content.json, no se corrio derive.py/gate.py, no se redacto outreach-draft.md: no aplica para este status."
+}

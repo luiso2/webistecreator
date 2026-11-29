@@ -1,0 +1,44 @@
+{
+  "slug": "5-and-2-carpet-and-tile-care",
+  "name": "5 & 2 Carpet and Tile Care LLC",
+  "niche": "carpet/tile cleaning",
+  "city": "Cape Coral, FL",
+  "address": "306 NE 19th Pl, Cape Coral, FL 33909, United States",
+  "phone": "+1 239-738-0551",
+  "rating": 5.0,
+  "reviews": 91,
+  "category_on_maps": "Carpet cleaning service",
+  "hours_found": true,
+  "hours": [
+    "Sunday, 8 AM to 2 PM",
+    "Monday, 7 AM to 7 PM",
+    "Tuesday, 7 AM to 7 PM",
+    "Wednesday, 7 AM to 7 PM",
+    "Thursday, 7 AM to 7 PM",
+    "Friday, 7 AM to 7 PM",
+    "Saturday, 7 AM to 6 PM"
+  ],
+  "maps_url": "https://www.google.com/maps/place/5+%26+2+Carpet+and+Tile+Care+LLC/data=!4m7!3m6!1s0x2d17e91ff57e7403:0x5c3b4acaf915d6fd!8m2!3d26.6584095!4d-81.9344234!16s%2Fg%2F11txxgpn6_!19sChIJA3R-9R_pFy0R_dYV-cpKO1w?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+  "website_on_maps_panel": "https://www.fiveandtwoclean.com/",
+  "has_own_site": true,
+  "status": "skipped_has_website",
+  "website_check": {
+    "source": "Google Maps detail panel (scripts/gmaps_detail.js) returned a website field directly: https://www.fiveandtwoclean.com/. This by itself (per PIPELINE.md fase 1.2 / FORGE-BRIEF 1) is enough to mark has_own_site=true, but it was verified live to rule out a false positive before stopping.",
+    "verification": "curl -L with a Chrome User-Agent to https://www.fiveandtwoclean.com/ returned HTTP 200. <title>Home - 5&2 Pro Cleaning</title>. The phone number (239) 738-0551 appears twice on the page, exact match to the Google Maps listing's phone +1 239-738-0551. The page mentions 'Cape Coral' (3x) and 'Bonita Springs' (3x) and 'Carpet'/'carpet' 60 total times, consistent with the Maps 'From the owner' description: '5&2 Pro Cleaning provides carpet, upholstery, rug, curtain, mattress, floor, residential, post-construction, deep, office, and commercial cleaning in Bonita Springs.' This is not a directory, not a booking subdomain, not a theme-demo placeholder: it is the business's own live, branded domain with matching contact info.",
+    "conclusion": "has_own_site = true (confirmed, high confidence). This is a real, operating own-domain website for this exact business, not a Yelp/directory/booking-platform listing."
+  },
+  "note": "STOPPED at the mandatory own-website check (fase 1.4 of the task / PIPELINE.md fase 1.2, leccion MaRe). The Google Maps listing itself already exposes a website field pointing to fiveandtwoclean.com, which was verified live and matches the business exactly (same phone, same services, same city). Per the pipeline's hard rule, a business with a confirmed real own website is never built as a 'no website' demo; it would only be eligible via a direct redesign-angle request, which was not what was asked here. No further research (reviews, photos, email) was pulled beyond what gmaps_detail.js already returned, to avoid spending budget on a business that is disqualified by this check alone.",
+  "reviewSamples_from_detail": [],
+  "service_mentions_from_maps_panel": [
+    "tile cleaning, mentioned in 4 reviews",
+    "sectional cleaning, mentioned in 3 reviews",
+    "couch cleaning, mentioned in 9 reviews",
+    "flexible scheduling, mentioned in 3 reviews",
+    "odor removal, mentioned in 3 reviews",
+    "rug cleaning, mentioned in 6 reviews",
+    "fair pricing, mentioned in 7 reviews",
+    "prompt arrival, mentioned in 2 reviews",
+    "detailed work, mentioned in 2 reviews",
+    "respectful staff, mentioned in 5 reviews"
+  ]
+}
