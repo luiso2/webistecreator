@@ -1,0 +1,66 @@
+{
+  "slug": "invictus-roofing-solutions",
+  "name": "Invictus Roofing Solutions",
+  "niche": "roofing",
+  "city": "Fort Lauderdale, FL",
+  "maps_url": "https://www.google.com/maps/place/Invictus+Roofing+Solutions/data=!4m7!3m6!1s0x88d901e5b4c8768b:0x3e5118acb5af96c8!8m2!3d26.1530487!4d-80.1082189!16s%2Fg%2F11mm01gs_v!19sChIJi3bItOUB2YgRyJavtawYUT4?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+  "address": "2831 NE 21st Ct, Fort Lauderdale, FL 33305, United States",
+  "phone": "+1 954-449-6781",
+  "rating": 4.9,
+  "reviews": 34,
+  "category": "Roofing contractor",
+  "hours": "Open 24 hours (all days) as shown on Google Business profile",
+  "website": null,
+  "has_own_site": false,
+  "email": null,
+  "language": "en",
+  "research_degradado": false,
+  "status": "failed",
+  "failure_reason": "LEAD-GEN SHELL PATTERN (high confidence): the Google Business Profile has only 2 unique photos total (1 duplicate of 3 returned by scripts). Photo 1, used as the de-facto hero/storefront image, is a STOCK TEMPLATE PHOTO that was never properly customized: the storefront door glass shows the fabricated placeholder phone number '555-123-6789' (NOT the real +1 954-449-6781 listed on the profile), a street-number plaque reading '1340' (NOT 2831 NE 21st Ct), and a typo 'BUCIESS HOURS' on the hours signage. This is the exact signature of a mass-produced lead-gen/call-center Google Business Profile template: a stock storefront image with a logo overlay, never actually photographed at this business's real address. Photo 2 (a close-up of damaged asphalt shingles) is a generic roof-damage stock-style photo with no verifiable link to this specific company's own work. No corroborating web presence exists anywhere else: no own website (confirmed null on Maps panel, no DNS/content found for invictusroofingsolutions.com or close variants), no Facebook page, no Instagram, no BBB/Angi/HomeAdvisor/Thumbtack/GAF contractor listing, no Sunbiz or DBPR Florida contractor-license record found under this exact name, and the phone number +1 954-449-6781 does not appear anywhere else on the public web. Reviews are detailed and specific (storm damage, metal roof repair, skylights, gutters, naming staff 'Tracy' and 'Brayden' repeatedly across different reviewers) which on their own look plausible, but combined with the fabricated storefront photo and total absence of any independent footprint, this looks like a shell profile belonging to a lead-gen/marketing network rather than a real distinct local roofing contractor with its own crew and office. Per the task's explicit caution about Florida roofing lead-gen networks producing near-identical GBPs pointing to a shared call center, this is treated as a failed candidate and was NOT built.",
+  "photos_found": {
+    "total_unique_on_maps": 2,
+    "kept_files": [
+      "assets/raw/gmaps-1.jpg (fabricated stock storefront photo, placeholder phone/address, typo in hours sign -- NOT used in any build)",
+      "assets/raw/gmaps-3.jpg (generic roof-damage close-up, unverifiable as this company's own work -- NOT used in any build)"
+    ],
+    "usable_for_gallery": 0,
+    "note": "Well below the 5-real-photo minimum required by FORGE-BRIEF even before considering authenticity; the authenticity problem makes it a clear fail regardless of count."
+  },
+  "review_samples_verbatim_truncated_by_google": [
+    {
+      "author": "Rhonda Hogan",
+      "stars": 5,
+      "text": "great roofer to work with, efficient, on time, and they did very nice work. we had a complete roof replacement along with new gutters and skylights, and everything looks great. the communication was spectacular, and tracy kept us updated …"
+    },
+    {
+      "author": "Brent Becker",
+      "stars": 5,
+      "text": "the crew was wonderful to work with when i needed not just one, but two roofing repairs. they came out fast for the first repair and quickly provided an estimate for the second. tracy and brayden also made sure the damaged roof areas were …"
+    },
+    {
+      "author": "Steven Cooley",
+      "stars": 5,
+      "text": "We found a leak spot on our mud room ceiling and first thought it was plumbing, but it turned out to be a roofing issue. i called a local roofer, and tracy responded right away when we needed help. Excellent customer service, very kind, …"
+    },
+    {
+      "author": "Geoffrey30 K",
+      "stars": 5,
+      "text": "We first heard about Invictus Roofing Solutions after seeing the roofing work they completed on a nearby home. We hired them to install new shingles over a small home addition and tie the new roof section into the existing roof system. The …"
+    },
+    {
+      "author": "M Stanton",
+      "stars": 5,
+      "text": "After a strong Florida storm, debris and heavy rain on our steep metal roof damaged two vent stacks and bent a couple sections of gutter with leaf guards. We were worried because not many roofers handle metal roof repair, and this seemed …"
+    }
+  ],
+  "verification_steps_taken": [
+    "node scripts/gmaps_detail2.js -> live rating 4.9/34, address, phone, hours, website:null, 3 photo URLs (2 unique after dedupe)",
+    "node scripts/gmaps_reviews.js -> 5 distinct reviewer quotes, all truncated by Google's card UI",
+    "node scripts/gmaps_photocycle.js 25 -> only 2 more URLs returned, one duplicate of detail2's set -> confirmed total of 2 unique photos on the whole profile",
+    "Downloaded and visually inspected both unique photos with PIL/Read: photo 1 is a fabricated stock storefront image with wrong address/phone/typo; photo 2 is an unverifiable generic roof-damage close-up",
+    "curl -I on invictusroofingsolutions.com, invictusroofing.com, invictus-roofing.com, invictusroofingfl.com: no matching real site found (one unrelated domain behind Cloudflare challenge, others no DNS/unreachable)",
+    "WebSearch for business name + city + website/Facebook/Instagram: zero hits for this exact business in Fort Lauderdale on any directory, social platform, or license registry",
+    "WebSearch for the exact phone number: zero hits anywhere else on the web",
+    "WebSearch for Sunbiz/DBPR Florida contractor license under this name: no record found"
+  ]
+}
