@@ -23,7 +23,7 @@ Best,
 Michael Vargas
 Merktop
 
-## dm_message (Instagram DM / WhatsApp, <=450 chars, English)
+## DM / WhatsApp version
 
 Hi! I'm Michael from Merktop. I saw Haus Head Spa already has a site (hausheadspa.com), so as an exercise I put together an alternative premium design using your real Fresha menu, reviews (4.8, 474 on Google) and photos: https://siteforge-demos.odd-forest-9504.workers.dev/haus-head-spa-bocaraton/ It doesn't touch your Fresha booking at all. If you like it we can put it on your own domain, if not no problem, I'll take it down.
 

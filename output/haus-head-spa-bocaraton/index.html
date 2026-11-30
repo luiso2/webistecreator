@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <meta name="theme-color" content="#efebf5" />
+  <meta name="theme-color" content="#e6f0e1" />
   <title>Haus Head Spa · Japanese Head Spa in Boca Raton, FL</title>
   <meta name="description" content="Haus Head Spa: Japanese head spa and scalp ritual suite in Boca Raton, FL. 4.8 stars across 474 Google reviews. Steam, scalp massage and nourishment on Yamato Road." />
   <meta property="og:title" content="Haus Head Spa · Boca Raton, FL" />
@@ -47,16 +47,16 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f2f7fa;
-      --bg-2: #e1edf2;
-      --surface: rgba(246,251,253,0.7);
-      --ink: #232f32;
-      --ink-60: rgba(35,47,50,0.62);
-      --ink-40: rgba(35,47,50,0.42);
-      --accent-deep: #4e829c;
-      --accent-mid: #7eaac0;
-      --accent-soft: #e1edf2;
-      --accent-ghost: rgba(78,130,156,0.14);
+      --bg: #f5f0e8;
+      --bg-2: #ede4d8;
+      --surface: rgba(249,242,235,0.7);
+      --ink: #302922;
+      --ink-60: rgba(48,41,34,0.62);
+      --ink-40: rgba(48,41,34,0.42);
+      --accent-deep: #957b4e;
+      --accent-mid: #bba379;
+      --accent-soft: #ede4d8;
+      --accent-ghost: rgba(149,123,78,0.14);
     }
     html, body { background: var(--bg); }
     body { font-family: 'Poppins', system-ui, sans-serif; color: var(--ink); overflow-x: hidden; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
@@ -64,10 +64,10 @@
     .font-script  { font-family: 'Playfair Display', serif; font-style: italic; }
     h1, h2, h3 { word-break: keep-all; overflow-wrap: break-word; }
     section { scroll-margin-top: 88px; }
-    .glass { background: var(--surface); backdrop-filter: blur(16px) saturate(150%); -webkit-backdrop-filter: blur(16px) saturate(150%); border: 1px solid rgba(78,130,156,0.16); transition: background 0.35s ease, border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease; }
-    .glass-hover:hover { background: rgba(246,251,253,0.88); border-color: rgba(78,130,156,0.32); transform: translateY(-4px); box-shadow: 0 18px 42px rgba(35,47,50,0.14), 0 0 40px rgba(78,130,156,0.08); }
+    .glass { background: var(--surface); backdrop-filter: blur(16px) saturate(150%); -webkit-backdrop-filter: blur(16px) saturate(150%); border: 1px solid rgba(149,123,78,0.16); transition: background 0.35s ease, border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease; }
+    .glass-hover:hover { background: rgba(249,242,235,0.88); border-color: rgba(149,123,78,0.32); transform: translateY(-4px); box-shadow: 0 18px 42px rgba(48,41,34,0.14), 0 0 40px rgba(149,123,78,0.08); }
     .text-shine {
-      background: linear-gradient(110deg, #4e829c 0%, #7caec5 30%, #2f515c 52%, #4e829c 75%, #5e95ae 100%);
+      background: linear-gradient(110deg, #957b4e 0%, #c0a478 30%, #58452e 52%, #957b4e 75%, #a98a5b 100%);
       background-size: 200% auto; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
       animation: shimmer 12s linear infinite;
     }
@@ -75,9 +75,9 @@
     .glow-bg { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
     .orb { position: absolute; border-radius: 50%; filter: blur(110px); animation: breathe 16s ease-in-out infinite; will-change: transform; }
     @keyframes breathe { 0%, 100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(2%, -3%, 0) scale(1.08); } }
-    .orb-a { width: 560px; height: 560px; background: radial-gradient(circle, #d6e8f1 0%, transparent 70%); opacity: 0.8; top: -12%; left: -10%; }
-    .orb-b { width: 620px; height: 620px; background: radial-gradient(circle, #aacbd7 0%, transparent 70%); opacity: 0.6; bottom: -22%; right: -14%; animation-delay: -7s; }
-    .orb-c { width: 380px; height: 380px; background: radial-gradient(circle, #c3dae3 0%, transparent 70%); opacity: 0.5; top: 38%; left: 52%; animation-delay: -11s; }
+    .orb-a { width: 560px; height: 560px; background: radial-gradient(circle, #ece0cd 0%, transparent 70%); opacity: 0.8; top: -12%; left: -10%; }
+    .orb-b { width: 620px; height: 620px; background: radial-gradient(circle, #d1bea4 0%, transparent 70%); opacity: 0.6; bottom: -22%; right: -14%; animation-delay: -7s; }
+    .orb-c { width: 380px; height: 380px; background: radial-gradient(circle, #decfbb 0%, transparent 70%); opacity: 0.5; top: 38%; left: 52%; animation-delay: -11s; }
     .grain::after {
       content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.05; z-index: 1;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
@@ -89,17 +89,17 @@
     img.blur-up.loaded { filter: blur(0); transform: scale(1); }
     .btn-3d {
       position: relative; overflow: hidden; isolation: isolate;
-      background: linear-gradient(180deg, #7eaac0 0%, #4e829c 48%, #386479 100%);
-      color: #f2f7fa; border: none; font-weight: 600;
+      background: linear-gradient(180deg, #bba379 0%, #957b4e 48%, #745d38 100%);
+      color: #f5f0e8; border: none; font-weight: 600;
       transition: transform 0.16s cubic-bezier(0.22,1,0.36,1), box-shadow 0.16s cubic-bezier(0.22,1,0.36,1);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -2px 5px rgba(27,58,68,0.4), 0 5px 0 #244b59, 0 12px 24px rgba(35,47,50,0.28);
+      box-shadow: inset 0 1px 0 rgba(247,247,247,0.3), inset 0 -2px 5px rgba(65,48,28,0.4), 0 5px 0 #554024, 0 12px 24px rgba(48,41,34,0.28);
     }
-    .btn-3d:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), inset 0 -2px 5px rgba(27,58,68,0.4), 0 7px 0 #244b59, 0 18px 34px rgba(35,47,50,0.32), 0 0 40px rgba(78,130,156,0.25); }
-    .btn-3d:active { transform: translateY(4px); box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), inset 0 -1px 3px rgba(27,58,68,0.45), 0 1px 0 #244b59, 0 4px 10px rgba(35,47,50,0.25); }
-    .btn-3d::after { content: ''; position: absolute; top: 0; left: -120%; width: 55%; height: 100%; z-index: -1; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent); transform: skewX(-20deg); transition: left 0.85s ease; }
+    .btn-3d:hover { transform: translateY(-2px); box-shadow: inset 0 1px 0 rgba(247,247,247,0.35), inset 0 -2px 5px rgba(65,48,28,0.4), 0 7px 0 #554024, 0 18px 34px rgba(48,41,34,0.32), 0 0 40px rgba(149,123,78,0.25); }
+    .btn-3d:active { transform: translateY(4px); box-shadow: inset 0 1px 0 rgba(247,247,247,0.25), inset 0 -1px 3px rgba(65,48,28,0.45), 0 1px 0 #554024, 0 4px 10px rgba(48,41,34,0.25); }
+    .btn-3d::after { content: ''; position: absolute; top: 0; left: -120%; width: 55%; height: 100%; z-index: -1; background: linear-gradient(90deg, transparent, rgba(247,247,247,0.35), transparent); transform: skewX(-20deg); transition: left 0.85s ease; }
     .btn-3d:hover::after { left: 150%; }
-    .btn-ghost { border: 1px solid rgba(78,130,156,0.35); color: var(--ink); transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease; }
-    .btn-ghost:hover { transform: translateY(-2px); border-color: rgba(78,130,156,0.7); background: rgba(78,130,156,0.08); box-shadow: 0 10px 26px rgba(35,47,50,0.14); }
+    .btn-ghost { border: 1px solid rgba(149,123,78,0.35); color: var(--ink); transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease; }
+    .btn-ghost:hover { transform: translateY(-2px); border-color: rgba(149,123,78,0.7); background: rgba(149,123,78,0.08); box-shadow: 0 10px 26px rgba(48,41,34,0.14); }
     .merktop-badge {
       display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.55rem 1rem 0.55rem 0.85rem; border-radius: 9999px;
       border: 1px solid rgba(212,168,75,0.45); background: linear-gradient(135deg, rgba(36,28,20,0.94) 0%, rgba(27,21,14,0.92) 100%);
@@ -110,40 +110,45 @@
     .merktop-dot { width: 6px; height: 6px; border-radius: 50%; background: #D4A84B; box-shadow: 0 0 10px rgba(212,168,75,0.85); animation: mkPulse 2.4s ease-in-out infinite; }
     @keyframes mkPulse { 0%,100% { opacity: 1; transform: scale(1);} 50% { opacity: 0.65; transform: scale(0.85);} }
     #nav { transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease; border-bottom: 1px solid transparent; }
-    #nav.scrolled { background: rgba(242,247,250,0.85); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border-color: var(--accent-ghost); box-shadow: 0 10px 30px rgba(35,47,50,0.1); }
+    #nav.scrolled { background: rgba(245,240,232,0.85); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border-color: var(--accent-ghost); box-shadow: 0 10px 30px rgba(48,41,34,0.1); }
     .nav-link { position: relative; color: var(--ink-60); transition: color 0.25s ease; }
     .nav-link::after { content: ''; position: absolute; left: 0; bottom: -4px; width: 0; height: 1px; background: var(--accent-deep); transition: width 0.3s cubic-bezier(0.22,1,0.36,1); }
     .nav-link:hover { color: var(--ink); }
     .nav-link:hover::after { width: 100%; }
-    .frame { position: relative; border-radius: 1.5rem; overflow: hidden; border: 1px solid var(--accent-ghost); box-shadow: 0 30px 80px rgba(35,47,50,0.2); }
-    .frame::before { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(78,130,156,0.14), inset 0 -60px 100px rgba(35,47,50,0.12); }
+    .frame { position: relative; border-radius: 1.5rem; overflow: hidden; border: 1px solid var(--accent-ghost); box-shadow: 0 30px 80px rgba(48,41,34,0.2); }
+    .frame::before { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(149,123,78,0.14), inset 0 -60px 100px rgba(48,41,34,0.12); }
     .zoomable img { transition: transform 0.8s cubic-bezier(0.22,1,0.36,1); }
     .zoomable:hover img { transform: scale(1.05); }
-    .step-num { font-family: 'Playfair Display', serif; background: linear-gradient(180deg, #7eaac0, #2f515c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-    .stars { color: #4e829c; letter-spacing: 2px; text-shadow: 0 0 14px rgba(78,130,156,0.3); }
+    .step-num { font-family: 'Playfair Display', serif; background: linear-gradient(180deg, #bba379, #58452e); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .stars { color: #957b4e; letter-spacing: 2px; text-shadow: 0 0 14px rgba(149,123,78,0.3); }
     .map-frame iframe { filter: grayscale(1) contrast(0.95) brightness(1); }
     .dark-band {
-      --ink: #f2f7fa; --ink-60: rgba(242,247,250,0.65); --ink-40: rgba(242,247,250,0.45);
-      --surface: rgba(255,255,255,0.05); --accent-ghost: rgba(197,188,231,0.16); color: var(--ink);
+      --ink: #f5f0e8; --ink-60: rgba(245,240,232,0.65); --ink-40: rgba(245,240,232,0.45);
+      --surface: rgba(247,247,247,0.05); --accent-ghost: rgba(203,226,180,0.16); color: var(--ink);
     }
-    .dark-band .text-shine { background-image: linear-gradient(110deg, #c0e0ee 0%, #e0f0f7 30%, #aacbd7 52%, #c0e0ee 75%, #d1e6f0 100%); }
-    .dark-band .orb-a { background: radial-gradient(circle, rgba(192,224,238,0.16) 0%, transparent 70%); opacity: 1; }
-    .dark-band .orb-b { background: radial-gradient(circle, rgba(131,132,182,0.14) 0%, transparent 70%); opacity: 1; }
-    .dark-band .btn-3d { background: linear-gradient(180deg, #f0f7fa 0%, #d2e6ed 48%, #a4c5d1 100%); color: #232f32; box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), inset 0 -2px 5px rgba(56,100,121,0.35), 0 5px 0 #587c87, 0 12px 24px rgba(0,0,0,0.45); }
-    .dark-band .btn-3d:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -2px 5px rgba(56,100,121,0.35), 0 7px 0 #587c87, 0 18px 34px rgba(0,0,0,0.55), 0 0 40px rgba(192,224,238,0.18); }
-    .dark-band .btn-3d:active { box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), inset 0 -1px 3px rgba(56,100,121,0.4), 0 1px 0 #587c87, 0 4px 10px rgba(0,0,0,0.4); }
-    .dark-band .btn-ghost { border-color: rgba(192,224,238,0.35); color: var(--ink); }
-    .dark-band .btn-ghost:hover { border-color: rgba(192,224,238,0.7); background: rgba(192,224,238,0.08); box-shadow: 0 10px 26px rgba(0,0,0,0.4); }
-    .dark-band .stars { color: #c0e0ee; text-shadow: 0 0 14px rgba(192,224,238,0.4); }
+    .dark-band .text-shine { background-image: linear-gradient(110deg, #e9d5b8 0%, #f3e8d6 30%, #d1bea4 52%, #e9d5b8 75%, #ecdec8 100%); }
+    .dark-band .orb-a { background: radial-gradient(circle, rgba(233,213,184,0.16) 0%, transparent 70%); opacity: 1; }
+    .dark-band .orb-b { background: radial-gradient(circle, rgba(163,177,126,0.14) 0%, transparent 70%); opacity: 1; }
+    .dark-band .btn-3d { background: linear-gradient(180deg, #f6efe5 0%, #e9dbc9 48%, #cbb89e 100%); color: #302922; box-shadow: inset 0 1px 0 rgba(247,247,247,0.55), inset 0 -2px 5px rgba(116,93,56,0.35), 0 5px 0 #826e56, 0 12px 24px rgba(0,0,0,0.45); }
+    .dark-band .btn-3d:hover { box-shadow: inset 0 1px 0 rgba(247,247,247,0.6), inset 0 -2px 5px rgba(116,93,56,0.35), 0 7px 0 #826e56, 0 18px 34px rgba(0,0,0,0.55), 0 0 40px rgba(233,213,184,0.18); }
+    .dark-band .btn-3d:active { box-shadow: inset 0 1px 0 rgba(247,247,247,0.4), inset 0 -1px 3px rgba(116,93,56,0.4), 0 1px 0 #826e56, 0 4px 10px rgba(0,0,0,0.4); }
+    .dark-band .btn-ghost { border-color: rgba(233,213,184,0.35); color: var(--ink); }
+    .dark-band .btn-ghost:hover { border-color: rgba(233,213,184,0.7); background: rgba(233,213,184,0.08); box-shadow: 0 10px 26px rgba(0,0,0,0.4); }
+    .dark-band .stars { color: #e9d5b8; text-shadow: 0 0 14px rgba(233,213,184,0.4); }
     .book-float {
-      position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 56px; height: 56px; border-radius: 9999px;
+      position: fixed; right: 18px; bottom: 18px; z-index: 60; min-width: 56px; height: 56px; padding: 0 18px; gap: 9px; border-radius: 9999px;
       display: flex; align-items: center; justify-content: center;
-      background: linear-gradient(180deg, #7eaac0 0%, #4e829c 100%);
-      box-shadow: 0 6px 0 #244b59, 0 14px 30px rgba(35,47,50,0.35);
+      background: linear-gradient(180deg, #bba379 0%, #957b4e 100%);
+      box-shadow: 0 6px 0 #554024, 0 14px 30px rgba(48,41,34,0.35);
       transition: transform 0.16s cubic-bezier(0.22,1,0.36,1), box-shadow 0.16s ease;
     }
-    .book-float:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 8px 0 #244b59, 0 20px 40px rgba(35,47,50,0.4), 0 0 34px rgba(78,130,156,0.35); }
-    .book-float:active { transform: translateY(3px); box-shadow: 0 2px 0 #244b59, 0 6px 14px rgba(35,47,50,0.3); }
+    .book-float-label { color: #fff; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.04em; white-space: nowrap; }
+    .book-float:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 8px 0 #554024, 0 20px 40px rgba(48,41,34,0.4), 0 0 34px rgba(149,123,78,0.35); }
+    .book-float:active { transform: translateY(3px); box-shadow: 0 2px 0 #554024, 0 6px 14px rgba(48,41,34,0.3); }
+    @media (max-width: 640px) {
+      .book-float { right: 12px; left: 12px; bottom: 12px; height: 50px; padding: 0 16px; }
+      .book-float-label { font-size: 0.8rem; }
+    }
 
     /* ============ Motion v2 ============ */
     #preloader {
@@ -152,13 +157,13 @@
     }
     #preloader.done { opacity: 0; visibility: hidden; pointer-events: none; }
     @keyframes preAuto { to { opacity: 0; visibility: hidden; } }
-    .pre-mono { width: 64px; height: 64px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--accent-deep); border: 1px solid rgba(78,130,156,0.35); background: rgba(78,130,156,0.08); animation: preMono 0.9s cubic-bezier(0.22,1,0.36,1) both; }
+    .pre-mono { width: 64px; height: 64px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--accent-deep); border: 1px solid rgba(149,123,78,0.35); background: rgba(149,123,78,0.08); animation: preMono 0.9s cubic-bezier(0.22,1,0.36,1) both; }
     .pre-word { font-family: 'Playfair Display', serif; font-size: 0.95rem; letter-spacing: 0.45em; text-indent: 0.45em; text-transform: uppercase; color: var(--ink); animation: preWord 1s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
     .pre-line { width: 44px; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-mid), transparent); animation: preLine 1s cubic-bezier(0.22,1,0.36,1) 0.3s both; }
     @keyframes preMono { from { opacity: 0; transform: scale(0.82); } to { opacity: 1; transform: scale(1); } }
     @keyframes preWord { from { opacity: 0; transform: translateY(14px); clip-path: inset(0 0 100% 0); } to { opacity: 1; transform: translateY(0); clip-path: inset(0 0 -20% 0); } }
     @keyframes preLine { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    #scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 90; background: linear-gradient(90deg, #386479 0%, #4e829c 45%, #a0c9d9 100%); transform: scaleX(0); transform-origin: left center; will-change: transform; pointer-events: none; }
+    #scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 90; background: linear-gradient(90deg, #745d38 0%, #957b4e 45%, #d4bb9a 100%); transform: scaleX(0); transform-origin: left center; will-change: transform; pointer-events: none; }
     .img-reveal { clip-path: inset(0 0 100% 0); transition: clip-path 1.15s cubic-bezier(0.22,1,0.36,1); }
     .img-reveal.in { clip-path: inset(-120px -120px -120px -120px); }
     .img-reveal img { scale: 1.06; transition: filter 0.9s ease, transform 0.8s cubic-bezier(0.22,1,0.36,1), scale 1.3s cubic-bezier(0.22,1,0.36,1); }
@@ -174,14 +179,14 @@
     @media (hover: hover) and (pointer: fine) {
       .magnetic { transition: transform 0.16s cubic-bezier(0.22,1,0.36,1), box-shadow 0.16s cubic-bezier(0.22,1,0.36,1), translate 0.45s cubic-bezier(0.34,1.56,0.64,1); }
       .tilt { position: relative; transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.18s ease-out; }
-      .tilt::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,0.25) 0%, transparent 62%); opacity: 0; transition: opacity 0.35s ease; }
+      .tilt::before { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: inherit; pointer-events: none; background: radial-gradient(420px circle at var(--gx, 50%) var(--gy, 50%), rgba(247,247,247,0.25) 0%, transparent 62%); opacity: 0; transition: opacity 0.35s ease; }
       .tilt:hover::before { opacity: 1; }
     }
-    .cursor-glow { position: absolute; top: 0; left: 0; width: 560px; height: 560px; margin: -280px 0 0 -280px; border-radius: 9999px; pointer-events: none; z-index: 1; opacity: 0; background: radial-gradient(circle, rgba(192,224,238,0.14) 0%, rgba(78,130,156,0.08) 42%, transparent 70%); transition: opacity 0.5s ease; will-change: transform; }
+    .cursor-glow { position: absolute; top: 0; left: 0; width: 560px; height: 560px; margin: -280px 0 0 -280px; border-radius: 9999px; pointer-events: none; z-index: 1; opacity: 0; background: radial-gradient(circle, rgba(233,213,184,0.14) 0%, rgba(149,123,78,0.08) 42%, transparent 70%); transition: opacity 0.5s ease; will-change: transform; }
     .cursor-glow.on { opacity: 1; }
     .back-top { position: fixed; left: 18px; bottom: 18px; z-index: 60; width: 48px; height: 48px; border-radius: 9999px; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--accent-deep); opacity: 0; visibility: hidden; transform: translateY(14px); transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.4s cubic-bezier(0.22,1,0.36,1), border-color 0.3s ease, background 0.3s ease; }
     .back-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
-    .back-top.show:hover { border-color: rgba(78,130,156,0.5); transform: translateY(-3px); }
+    .back-top.show:hover { border-color: rgba(149,123,78,0.5); transform: translateY(-3px); }
 
     /* ============ Motion v3 (premium+) ============ */
     .split-word { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; margin-bottom: -0.08em; }
@@ -190,8 +195,8 @@
     .sec-num { position: absolute; top: 0.6rem; right: 1rem; z-index: 0; pointer-events: none; user-select: none; font-family: 'Playfair Display', serif; font-size: clamp(5.5rem, 14vw, 10rem); line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--accent-ghost); }
     .frame .tile-cap {
       position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 1.6rem 1.1rem 0.95rem;
-      font-family: 'Playfair Display', serif; font-style: italic; font-size: 0.95rem; color: #f3f9fb;
-      background: linear-gradient(180deg, transparent 0%, rgba(17,34,39,0.62) 100%);
+      font-family: 'Playfair Display', serif; font-style: italic; font-size: 0.95rem; color: #f6efe9;
+      background: linear-gradient(180deg, transparent 0%, rgba(37,27,17,0.62) 100%);
       opacity: 0; transform: translateY(12px); transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22,1,0.36,1);
     }
     .frame:hover .tile-cap { opacity: 1; transform: translateY(0); }
@@ -199,7 +204,7 @@
     .cursor-ring { position: fixed; top: 0; left: 0; z-index: 95; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1.5px solid var(--accent-mid); border-radius: 9999px; pointer-events: none; opacity: 0; transition: opacity 0.3s ease, scale 0.3s cubic-bezier(0.22,1,0.36,1); will-change: transform; }
     .cursor-ring.on { opacity: 0.75; }
     .cursor-ring.big { scale: 1.7; opacity: 0.45; }
-    .foot-mark { position: absolute; left: 0; right: 0; bottom: -0.22em; z-index: 0; text-align: center; font-family: 'Playfair Display', serif; font-size: clamp(4rem, 15vw, 11rem); line-height: 1; white-space: nowrap; color: transparent; -webkit-text-stroke: 1px rgba(192,224,238,0.09); pointer-events: none; user-select: none; }
+    .foot-mark { position: absolute; left: 0; right: 0; bottom: -0.22em; z-index: 0; text-align: center; font-family: 'Playfair Display', serif; font-size: clamp(4rem, 15vw, 11rem); line-height: 1; white-space: nowrap; color: transparent; -webkit-text-stroke: 1px rgba(233,213,184,0.09); pointer-events: none; user-select: none; }
 
     @media (prefers-reduced-motion: reduce) {
       .text-shine, .orb, .merktop-dot { animation: none !important; }
@@ -298,7 +303,7 @@
   <header id="nav" class="fixed top-0 inset-x-0 z-50">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between">
       <a href="#top" class="flex items-center gap-3">
-        <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="w-10 h-10 rounded-full object-cover ring-1 ring-[rgba(141,82,205,0.35)]" />
+        <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="w-10 h-10 rounded-full object-cover ring-1 ring-[rgba(106,200,79,0.35)]" />
         <span class="font-display text-base sm:text-xl tracking-[0.04em] sm:tracking-[0.1em] uppercase whitespace-nowrap">Haus <span class="text-[color:var(--accent-deep)]">Head Spa</span></span>
       </a>
       <nav class="hidden md:flex items-center gap-7 text-sm font-light">
@@ -432,7 +437,7 @@
         </div>
         <div class="reveal flex flex-wrap gap-4" style="transition-delay:360ms">
           <div class="flex items-center gap-3 glass glass-hover rounded-full pr-5 pl-1.5 py-1.5">
-            <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="blur-up w-10 h-10 rounded-full object-cover ring-1 ring-[rgba(141,82,205,0.3)]" loading="lazy" />
+            <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="blur-up w-10 h-10 rounded-full object-cover ring-1 ring-[rgba(106,200,79,0.3)]" loading="lazy" />
             <span class="text-sm font-light">Leticia · <span class="text-[color:var(--ink-40)]" data-es="Esteticista de head spa" data-en="Head spa esthetician">Head spa esthetician</span></span>
           </div>
         </div>
@@ -483,7 +488,7 @@
         <p class="reveal mt-5 text-sm text-[color:var(--ink-60)] font-light" style="transition-delay:160ms" data-es="Precios publicados en el menu de reservas propio de Haus Head Spa. El menu completo tambien incluye faciales, maquillaje permanente y pestañas: reserva directo para ver disponibilidad." data-en="Prices as published on Haus Head Spa's own booking menu. The full menu also covers facials, permanent makeup and lash services: book directly to see current availability.">Prices as published on Haus Head Spa's own booking menu. The full menu also covers facials, permanent makeup and lash services: book directly to see current availability.</p>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
-        <div class="glass glass-hover rounded-3xl p-7 flex flex-col reveal" style="border-color: rgba(141,82,205,0.4); box-shadow: 0 18px 50px rgba(0,0,0,0.35);">
+        <div class="glass glass-hover rounded-3xl p-7 flex flex-col reveal" style="border-color: rgba(106,200,79,0.4); box-shadow: 0 18px 50px rgba(0,0,0,0.35);">
           <p class="text-[11px] tracking-[0.25em] uppercase text-[color:var(--accent-deep)] mb-3" data-es="Lo mas reservado" data-en="Most booked">Most booked</p>
           <h3 class="font-display text-2xl leading-snug mb-3" data-es="Head Spa Japones" data-en="Japanese Head Spa">Japanese Head Spa</h3>
           <p class="text-sm text-[color:var(--ink-60)] font-light leading-relaxed mb-6" data-es="El ritual insignia de 75 minutos: limpieza profunda, vapor y masaje craneal completo." data-en="The signature 75-minute ritual: deep cleanse, steam and a full scalp massage.">The signature 75-minute ritual: deep cleanse, steam and a full scalp massage.</p>
@@ -616,7 +621,7 @@
             <div>
               <p class="font-medium mb-1" data-es="Llamar o escribir" data-en="Call or text">Call or text</p>
               <p class="text-sm text-[color:var(--ink-60)] font-light" data-es="La via mas rapida para preguntar por disponibilidad." data-en="The fastest way to ask about availability.">The fastest way to ask about availability.</p>
-              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(141,82,205,0.4)]" href="tel:+15618267435">+1 (561) 826-7435</a>
+              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(106,200,79,0.4)]" href="tel:+15618267435">+1 (561) 826-7435</a>
             </div>
           </div>
           <div class="glass glass-hover rounded-2xl p-6 flex items-start gap-4 reveal" style="transition-delay:200ms">
@@ -624,7 +629,7 @@
             <div>
               <p class="font-medium mb-1" data-es="Horario" data-en="Hours">Hours</p>
               <p class="text-sm text-[color:var(--ink-60)] font-light" data-es="Martes a domingo. Lunes solo con cita previa." data-en="Tuesday through Sunday. Monday by appointment only.">Tuesday through Sunday. Monday by appointment only.</p>
-              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(141,82,205,0.4)]" href="https://www.google.com/maps/place/Haus+Head+Spa/data=!4m7!3m6!1s0x88d91982eef3b531:0xd943369b12677a47!8m2!3d26.3953013!4d-80.2058018!16s%2Fg%2F11vxgtp588!19sChIJMbXz7oIZ2YgRR3pnEps2Q9k" target="_blank" rel="noopener">Tue-Sun, 10 AM to 7 PM</a>
+              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(106,200,79,0.4)]" href="https://www.google.com/maps/place/Haus+Head+Spa/data=!4m7!3m6!1s0x88d91982eef3b531:0xd943369b12677a47!8m2!3d26.3953013!4d-80.2058018!16s%2Fg%2F11vxgtp588!19sChIJMbXz7oIZ2YgRR3pnEps2Q9k" target="_blank" rel="noopener">Tue-Sun, 10 AM to 7 PM</a>
             </div>
           </div>
           <div class="glass glass-hover rounded-2xl p-6 flex items-start gap-4 reveal" style="transition-delay:260ms">
@@ -632,7 +637,7 @@
             <div>
               <p class="font-medium mb-1" data-es="4.8 en Google" data-en="4.8 on Google">4.8 on Google</p>
               <p class="text-sm text-[color:var(--ink-60)] font-light" data-es="474 reseñas verificadas de clientas reales en Boca Raton." data-en="474 verified reviews from real clients in Boca Raton.">474 verified reviews from real clients in Boca Raton.</p>
-              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(141,82,205,0.4)]" href="https://www.google.com/maps/place/Haus+Head+Spa/data=!4m7!3m6!1s0x88d91982eef3b531:0xd943369b12677a47!8m2!3d26.3953013!4d-80.2058018!16s%2Fg%2F11vxgtp588!19sChIJMbXz7oIZ2YgRR3pnEps2Q9k" target="_blank" rel="noopener">See reviews</a>
+              <a class="text-sm text-[color:var(--accent-deep)] underline underline-offset-4 decoration-[rgba(106,200,79,0.4)]" href="https://www.google.com/maps/place/Haus+Head+Spa/data=!4m7!3m6!1s0x88d91982eef3b531:0xd943369b12677a47!8m2!3d26.3953013!4d-80.2058018!16s%2Fg%2F11vxgtp588!19sChIJMbXz7oIZ2YgRR3pnEps2Q9k" target="_blank" rel="noopener">See reviews</a>
             </div>
           </div>
         </div>
@@ -644,7 +649,7 @@
   </section>
 
   <!-- CTA FINAL -->
-  <section id="cta-final" class="dark-band relative py-28 sm:py-36 overflow-hidden grain border-t border-[color:var(--accent-ghost)]" style="background: linear-gradient(180deg, #182529 0%, #101b1e 100%);">
+  <section id="cta-final" class="dark-band relative py-28 sm:py-36 overflow-hidden grain border-t border-[color:var(--accent-ghost)]" style="background: linear-gradient(180deg, #272018 0%, #1d1710 100%);">
     <div class="glow-bg"><div class="orb orb-a" style="opacity:0.7"></div><div class="orb orb-b" style="opacity:0.7"></div></div>
     <div id="ctaGlow" class="cursor-glow" aria-hidden="true"></div>
     <div class="relative z-10 max-w-3xl mx-auto px-5 sm:px-8 text-center">
@@ -659,12 +664,12 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="dark-band relative overflow-hidden border-t border-[color:var(--accent-ghost)] bg-[#10181b]">
+  <footer class="dark-band relative overflow-hidden border-t border-[color:var(--accent-ghost)] bg-[#1a150f]">
     <span class="foot-mark" aria-hidden="true">Haus Head Spa</span>
     <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid sm:grid-cols-3 gap-10">
       <div>
         <div class="flex items-center gap-3 mb-4">
-          <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="w-9 h-9 rounded-full object-cover ring-1 ring-[rgba(191,154,228,0.35)]" loading="lazy" />
+          <img src="assets/raw/gmaps-10.jpg" alt="Haus Head Spa" class="w-9 h-9 rounded-full object-cover ring-1 ring-[rgba(163,223,147,0.35)]" loading="lazy" />
           <span class="font-display text-lg tracking-[0.1em] uppercase">Haus Head Spa</span>
         </div>
         <p class="text-sm text-[color:var(--ink-40)] font-light leading-relaxed" data-es="Suite de head spa japones en Boca Raton, FL. 4.8 estrellas en 474 reseñas de Google." data-en="Japanese head spa suite in Boca Raton, FL. 4.8 stars across 474 Google reviews.">Japanese head spa suite in Boca Raton, FL. 4.8 stars across 474 Google reviews.</p>
@@ -672,11 +677,11 @@
       <div class="text-sm font-light text-[color:var(--ink-60)] space-y-2">
         <p class="text-xs tracking-[0.3em] uppercase text-[color:var(--ink-40)] mb-3" data-es="Contacto" data-en="Contact">Contacto</p>
         <p>10075 Yamato Road, Suite 1, Boca Raton, FL 33498</p>
-        <p><a href="https://www.fresha.com/en-GB/a/haus-head-spa-boca-raton-10075-yamato-road-ste-1-eu8gwt1l/all-offer?menu=true&share=true&pId=1228535" target="_blank" rel="noopener" class="hover:text-[#c0e0ee]" data-es="Reservar en Fresha" data-en="Book on Fresha">Book on Fresha</a></p>
+        <p><a href="https://www.fresha.com/en-GB/a/haus-head-spa-boca-raton-10075-yamato-road-ste-1-eu8gwt1l/all-offer?menu=true&share=true&pId=1228535" target="_blank" rel="noopener" class="hover:text-[#e9d5b8]" data-es="Reservar en Fresha" data-en="Book on Fresha">Book on Fresha</a></p>
       </div>
       <div class="text-sm font-light text-[color:var(--ink-60)] space-y-2">
         <p class="text-xs tracking-[0.3em] uppercase text-[color:var(--ink-40)] mb-3" data-es="Síguenos" data-en="Follow">Síguenos</p>
-        <p><a href="https://www.instagram.com/haus_head_spa/" target="_blank" rel="noopener" class="hover:text-[#c0e0ee]">Instagram · @haus_head_spa</a></p>
+        <p><a href="https://www.instagram.com/haus_head_spa/" target="_blank" rel="noopener" class="hover:text-[#e9d5b8]">Instagram · @haus_head_spa</a></p>
       </div>
     </div>
     <div class="border-t border-[color:var(--accent-ghost)]">
@@ -684,7 +689,7 @@
         <p class="text-xs text-[color:var(--ink-40)]">© 2026 Haus Head Spa.</p>
         <a href="https://merktop.com" target="_blank" rel="noopener" class="merktop-badge">
           <span class="merktop-dot"></span>
-          <span class="text-xs text-[#eae3f3]">Powered by <span class="font-semibold">Merktop</span></span>
+          <span class="text-xs text-[#deeeda]">Powered by <span class="font-semibold">Merktop</span></span>
         </a>
       </div>
     </div>
@@ -692,7 +697,7 @@
 
   <!-- Boton flotante de reserva -->
   <a href="https://www.fresha.com/en-GB/a/haus-head-spa-boca-raton-10075-yamato-road-ste-1-eu8gwt1l/all-offer?menu=true&share=true&pId=1228535" target="_blank" rel="noopener" class="book-float" aria-label="Book on Fresha">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f2f7fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5f0e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
     <span class="book-float-label" data-es="Reservar en Fresha" data-en="Book on Fresha">Book on Fresha</span>
   </a>
 
