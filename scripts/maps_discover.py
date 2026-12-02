@@ -239,16 +239,23 @@ def discover(
                 if candidates:
                     break
 
-            detail = browser.new_page(
-                user_agent=UA,
-                locale="en-US",
-                viewport={"width": 1400, "height": 1000},
-                extra_http_headers={"Accept-Language": "en-US,en;q=0.9"},
-            )
             results: list[dict] = []
             seen_names: set[str] = set()
             for href, label in candidates:
-                item = _detail(detail, href, label, location, niche, min_rating, min_reviews)
+                # Una pagina nueva por ficha: reutilizar la misma pagina para navegar
+                # entre varias /maps/place/ seguidas deja el panel de detalle a medio
+                # renderizar (el DOM viejo no siempre termina de limpiarse) y el h1
+                # queda vacio, descartando candidatos validos.
+                detail = browser.new_page(
+                    user_agent=UA,
+                    locale="en-US",
+                    viewport={"width": 1400, "height": 1000},
+                    extra_http_headers={"Accept-Language": "en-US,en;q=0.9"},
+                )
+                try:
+                    item = _detail(detail, href, label, location, niche, min_rating, min_reviews)
+                finally:
+                    detail.close()
                 if not item:
                     continue
                 key = re.sub(r"[^a-z0-9]", "", item["name"].lower())
