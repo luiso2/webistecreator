@@ -1,2 +1,2 @@
 // Generado por npm run build:styles. Cambia con cada contenido de Tailwind.
-export const SHARED_STYLE_REV = 'd545e9c8b6201a71';
+export const SHARED_STYLE_REV = '56e2747c864caf2b';
